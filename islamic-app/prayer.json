@@ -5096,11 +5096,11 @@
                 "prayer": [
                     {
                         "prayerName": "Suhoor",
-                        "prayerTime": "04:02"
+                        "prayerTime": "04:20"
                     },
                     {
                         "prayerName": "Fajr",
-                        "prayerTime": "04:03"
+                        "prayerTime": "04:30"
                     },
                     {
                         "prayerName": "Lever du Soleil",
@@ -5541,11 +5541,11 @@
                 "prayer": [
                     {
                         "prayerName": "Suhoor",
-                        "prayerTime": "04:03"
+                        "prayerTime": "04:30"
                     },
                     {
                         "prayerName": "Fajr",
-                        "prayerTime": "04:04"
+                        "prayerTime": "04:40"
                     },
                     {
                         "prayerName": "Lever du Soleil",
