@@ -81,11 +81,11 @@
                 "prayer": [
                     {
                         "prayerName": "Suhoor",
-                        "prayerTime": "05:02"
+                        "prayerTime": "05:20"
                     },
                     {
                         "prayerName": "Fajr",
-                        "prayerTime": "05:03"
+                        "prayerTime": "05:30"
                     },
                     {
                         "prayerName": "Lever du Soleil",
@@ -118,11 +118,11 @@
                 "prayer": [
                     {
                         "prayerName": "Suhoor",
-                        "prayerTime": "05:02"
+                        "prayerTime": "05:20"
                     },
                     {
                         "prayerName": "Fajr",
-                        "prayerTime": "05:03"
+                        "prayerTime": "05:30"
                     },
                     {
                         "prayerName": "Lever du Soleil",
@@ -323,7 +323,7 @@
                     },
                     {
                         "prayerName": "Asr",
-                        "prayerTime": "16:02"
+                        "prayerTime": "16:20"
                     },
                     {
                         "prayerName": "Maghrib",
@@ -360,7 +360,7 @@
                     },
                     {
                         "prayerName": "Asr",
-                        "prayerTime": "16:02"
+                        "prayerTime": "16:20"
                     },
                     {
                         "prayerName": "Maghrib",
@@ -397,7 +397,7 @@
                     },
                     {
                         "prayerName": "Asr",
-                        "prayerTime": "16:02"
+                        "prayerTime": "16:20"
                     },
                     {
                         "prayerName": "Maghrib",
@@ -516,7 +516,7 @@
                     },
                     {
                         "prayerName": "Esha",
-                        "prayerTime": "19:01"
+                        "prayerTime": "19:10"
                     }
                 ]
             },
@@ -541,7 +541,7 @@
                     },
                     {
                         "prayerName": "Dhuhr",
-                        "prayerTime": "12:02"
+                        "prayerTime": "12:20"
                     },
                     {
                         "prayerName": "Asr",
@@ -553,7 +553,7 @@
                     },
                     {
                         "prayerName": "Esha",
-                        "prayerTime": "19:01"
+                        "prayerTime": "19:10"
                     }
                 ]
             },
@@ -578,7 +578,7 @@
                     },
                     {
                         "prayerName": "Dhuhr",
-                        "prayerTime": "12:02"
+                        "prayerTime": "12:20"
                     },
                     {
                         "prayerName": "Asr",
@@ -590,7 +590,7 @@
                     },
                     {
                         "prayerName": "Esha",
-                        "prayerTime": "19:01"
+                        "prayerTime": "19:10"
                     }
                 ]
             },
@@ -615,7 +615,7 @@
                     },
                     {
                         "prayerName": "Dhuhr",
-                        "prayerTime": "12:02"
+                        "prayerTime": "12:20"
                     },
                     {
                         "prayerName": "Asr",
@@ -652,7 +652,7 @@
                     },
                     {
                         "prayerName": "Dhuhr",
-                        "prayerTime": "12:02"
+                        "prayerTime": "12:20"
                     },
                     {
                         "prayerName": "Asr",
@@ -689,7 +689,7 @@
                     },
                     {
                         "prayerName": "Dhuhr",
-                        "prayerTime": "12:02"
+                        "prayerTime": "12:20"
                     },
                     {
                         "prayerName": "Asr",
@@ -747,11 +747,11 @@
                 "prayer": [
                     {
                         "prayerName": "Suhoor",
-                        "prayerTime": "05:01"
+                        "prayerTime": "05:10"
                     },
                     {
                         "prayerName": "Fajr",
-                        "prayerTime": "05:02"
+                        "prayerTime": "05:20"
                     },
                     {
                         "prayerName": "Lever du Soleil",
@@ -784,11 +784,11 @@
                 "prayer": [
                     {
                         "prayerName": "Suhoor",
-                        "prayerTime": "05:01"
+                        "prayerTime": "05:10"
                     },
                     {
                         "prayerName": "Fajr",
-                        "prayerTime": "05:02"
+                        "prayerTime": "05:20"
                     },
                     {
                         "prayerName": "Lever du Soleil",
@@ -1175,7 +1175,7 @@
                     },
                     {
                         "prayerName": "Dhuhr",
-                        "prayerTime": "12:02"
+                        "prayerTime": "12:20"
                     },
                     {
                         "prayerName": "Asr",
@@ -1212,7 +1212,7 @@
                     },
                     {
                         "prayerName": "Dhuhr",
-                        "prayerTime": "12:02"
+                        "prayerTime": "12:20"
                     },
                     {
                         "prayerName": "Asr",
@@ -1290,11 +1290,11 @@
                     },
                     {
                         "prayerName": "Asr",
-                        "prayerTime": "16:03"
+                        "prayerTime": "16:30"
                     },
                     {
                         "prayerName": "Maghrib",
-                        "prayerTime": "18:01"
+                        "prayerTime": "18:10"
                     },
                     {
                         "prayerName": "Esha",
@@ -1742,7 +1742,7 @@
                     },
                     {
                         "prayerName": "Esha",
-                        "prayerTime": "19:01"
+                        "prayerTime": "19:10"
                     }
                 ]
             },
@@ -1779,7 +1779,7 @@
                     },
                     {
                         "prayerName": "Esha",
-                        "prayerTime": "19:01"
+                        "prayerTime": "19:10"
                     }
                 ]
             },
@@ -1808,7 +1808,7 @@
                     },
                     {
                         "prayerName": "Asr",
-                        "prayerTime": "16:02"
+                        "prayerTime": "16:20"
                     },
                     {
                         "prayerName": "Maghrib",
@@ -1845,7 +1845,7 @@
                     },
                     {
                         "prayerName": "Asr",
-                        "prayerTime": "16:02"
+                        "prayerTime": "16:20"
                     },
                     {
                         "prayerName": "Maghrib",
@@ -2335,7 +2335,7 @@
                     },
                     {
                         "prayerName": "Maghrib",
-                        "prayerTime": "18:04"
+                        "prayerTime": "18:40"
                     },
                     {
                         "prayerName": "Esha",
@@ -2372,7 +2372,7 @@
                     },
                     {
                         "prayerName": "Maghrib",
-                        "prayerTime": "18:04"
+                        "prayerTime": "18:40"
                     },
                     {
                         "prayerName": "Esha",
@@ -2590,7 +2590,7 @@
                     },
                     {
                         "prayerName": "Asr",
-                        "prayerTime": "16:04"
+                        "prayerTime": "16:40"
                     },
                     {
                         "prayerName": "Maghrib",
@@ -2734,7 +2734,7 @@
                     },
                     {
                         "prayerName": "Dhuhr",
-                        "prayerTime": "12:01"
+                        "prayerTime": "12:10"
                     },
                     {
                         "prayerName": "Asr",
@@ -2771,7 +2771,7 @@
                     },
                     {
                         "prayerName": "Dhuhr",
-                        "prayerTime": "12:01"
+                        "prayerTime": "12:10"
                     },
                     {
                         "prayerName": "Asr",
@@ -2944,7 +2944,7 @@
                     },
                     {
                         "prayerName": "Fajr",
-                        "prayerTime": "04:01"
+                        "prayerTime": "04:10"
                     },
                     {
                         "prayerName": "Lever du Soleil",
@@ -2968,7 +2968,7 @@
                     },
                     {
                         "prayerName": "Esha",
-                        "prayerTime": "20:01"
+                        "prayerTime": "20:10"
                     }
                 ]
             },
@@ -2981,7 +2981,7 @@
                     },
                     {
                         "prayerName": "Fajr",
-                        "prayerTime": "04:01"
+                        "prayerTime": "04:10"
                     },
                     {
                         "prayerName": "Lever du Soleil",
@@ -3005,7 +3005,7 @@
                     },
                     {
                         "prayerName": "Esha",
-                        "prayerTime": "20:01"
+                        "prayerTime": "20:10"
                     }
                 ]
             },
@@ -3018,7 +3018,7 @@
                     },
                     {
                         "prayerName": "Fajr",
-                        "prayerTime": "04:01"
+                        "prayerTime": "04:10"
                     },
                     {
                         "prayerName": "Lever du Soleil",
@@ -3256,7 +3256,7 @@
                     },
                     {
                         "prayerName": "Asr",
-                        "prayerTime": "16:05"
+                        "prayerTime": "16:50"
                     },
                     {
                         "prayerName": "Maghrib",
@@ -3713,7 +3713,7 @@
                     },
                     {
                         "prayerName": "Esha",
-                        "prayerTime": "20:07"
+                        "prayerTime": "20:06"
                     }
                 ]
             },
@@ -3870,7 +3870,7 @@
                 "prayer": [
                     {
                         "prayerName": "Suhoor",
-                        "prayerTime": "04:04"
+                        "prayerTime": "04:40"
                     },
                     {
                         "prayerName": "Fajr",
@@ -4615,7 +4615,7 @@
                 "prayer": [
                     {
                         "prayerName": "Suhoor",
-                        "prayerTime": "04:01"
+                        "prayerTime": "04:10"
                     },
                     {
                         "prayerName": "Fajr",
@@ -4652,7 +4652,7 @@
                 "prayer": [
                     {
                         "prayerName": "Suhoor",
-                        "prayerTime": "04:01"
+                        "prayerTime": "04:10"
                     },
                     {
                         "prayerName": "Fajr",
@@ -5179,7 +5179,6 @@
                     {
                         "prayerName": "Lever du Soleil",
                         "prayerTime": "05:46"
-                        
                     },
                     {
                         "prayerName": "Zawal",
@@ -5636,7 +5635,7 @@
                     },
                     {
                         "prayerName": "Dhuhr",
-                        "prayerTime": "12:02"
+                        "prayerTime": "12:20"
                     },
                     {
                         "prayerName": "Asr",
@@ -5673,7 +5672,7 @@
                     },
                     {
                         "prayerName": "Dhuhr",
-                        "prayerTime": "12:02"
+                        "prayerTime": "12:20"
                     },
                     {
                         "prayerName": "Asr",
@@ -5710,7 +5709,7 @@
                     },
                     {
                         "prayerName": "Dhuhr",
-                        "prayerTime": "12:02"
+                        "prayerTime": "12:20"
                     },
                     {
                         "prayerName": "Asr",
@@ -5747,7 +5746,7 @@
                     },
                     {
                         "prayerName": "Dhuhr",
-                        "prayerTime": "12:02"
+                        "prayerTime": "12:20"
                     },
                     {
                         "prayerName": "Asr",
@@ -5784,7 +5783,7 @@
                     },
                     {
                         "prayerName": "Dhuhr",
-                        "prayerTime": "12:02"
+                        "prayerTime": "12:20"
                     },
                     {
                         "prayerName": "Asr",
@@ -6010,7 +6009,7 @@
                     },
                     {
                         "prayerName": "Asr",
-                        "prayerTime": "16:01"
+                        "prayerTime": "16:10"
                     },
                     {
                         "prayerName": "Maghrib",
@@ -6047,7 +6046,7 @@
                     },
                     {
                         "prayerName": "Asr",
-                        "prayerTime": "16:01"
+                        "prayerTime": "16:10"
                     },
                     {
                         "prayerName": "Maghrib",
@@ -6084,7 +6083,7 @@
                     },
                     {
                         "prayerName": "Asr",
-                        "prayerTime": "16:01"
+                        "prayerTime": "16:10"
                     },
                     {
                         "prayerName": "Maghrib",
@@ -6236,7 +6235,7 @@
                     },
                     {
                         "prayerName": "Maghrib",
-                        "prayerTime": "17:05"
+                        "prayerTime": "17:50"
                     },
                     {
                         "prayerName": "Esha",
@@ -6273,7 +6272,7 @@
                     },
                     {
                         "prayerName": "Maghrib",
-                        "prayerTime": "17:05"
+                        "prayerTime": "17:50"
                     },
                     {
                         "prayerName": "Esha",
@@ -6310,7 +6309,7 @@
                     },
                     {
                         "prayerName": "Maghrib",
-                        "prayerTime": "17:05"
+                        "prayerTime": "17:50"
                     },
                     {
                         "prayerName": "Esha",
@@ -8055,7 +8054,7 @@
                     },
                     {
                         "prayerName": "Asr",
-                        "prayerTime": "16:01"
+                        "prayerTime": "16:10"
                     },
                     {
                         "prayerName": "Maghrib",
@@ -8092,7 +8091,7 @@
                     },
                     {
                         "prayerName": "Asr",
-                        "prayerTime": "16:01"
+                        "prayerTime": "16:10"
                     },
                     {
                         "prayerName": "Maghrib",
@@ -8109,11 +8108,11 @@
                 "prayer": [
                     {
                         "prayerName": "Suhoor",
-                        "prayerTime": "05:01"
+                        "prayerTime": "05:10"
                     },
                     {
                         "prayerName": "Fajr",
-                        "prayerTime": "05:02"
+                        "prayerTime": "05:20"
                     },
                     {
                         "prayerName": "Lever du Soleil",
@@ -8146,11 +8145,11 @@
                 "prayer": [
                     {
                         "prayerName": "Suhoor",
-                        "prayerTime": "05:01"
+                        "prayerTime": "05:10"
                     },
                     {
                         "prayerName": "Fajr",
-                        "prayerTime": "05:02"
+                        "prayerTime": "05:20"
                     },
                     {
                         "prayerName": "Lever du Soleil",
@@ -8183,11 +8182,11 @@
                 "prayer": [
                     {
                         "prayerName": "Suhoor",
-                        "prayerTime": "05:01"
+                        "prayerTime": "05:10"
                     },
                     {
                         "prayerName": "Fajr",
-                        "prayerTime": "05:02"
+                        "prayerTime": "05:20"
                     },
                     {
                         "prayerName": "Lever du Soleil",
@@ -8220,11 +8219,11 @@
                 "prayer": [
                     {
                         "prayerName": "Suhoor",
-                        "prayerTime": "05:01"
+                        "prayerTime": "05:10"
                     },
                     {
                         "prayerName": "Fajr",
-                        "prayerTime": "05:02"
+                        "prayerTime": "05:20"
                     },
                     {
                         "prayerName": "Lever du Soleil",
@@ -9067,7 +9066,7 @@
                     },
                     {
                         "prayerName": "Esha",
-                        "prayerTime": "19:05"
+                        "prayerTime": "19:50"
                     }
                 ]
             },
@@ -9474,7 +9473,7 @@
                     },
                     {
                         "prayerName": "Esha",
-                        "prayerTime": "19:04"
+                        "prayerTime": "19:40"
                     }
                 ]
             },
@@ -9762,7 +9761,7 @@
                     },
                     {
                         "prayerName": "Asr",
-                        "prayerTime": "16:04"
+                        "prayerTime": "16:40"
                     },
                     {
                         "prayerName": "Maghrib",
@@ -9914,7 +9913,7 @@
                     },
                     {
                         "prayerName": "Maghrib",
-                        "prayerTime": "18:30"
+                        "prayerTime": "18:20"
                     },
                     {
                         "prayerName": "Esha",
@@ -10042,7 +10041,7 @@
                     },
                     {
                         "prayerName": "Fajr",
-                        "prayerTime": "05:01"
+                        "prayerTime": "05:10"
                     },
                     {
                         "prayerName": "Lever du Soleil",
@@ -10079,7 +10078,7 @@
                     },
                     {
                         "prayerName": "Fajr",
-                        "prayerTime": "05:01"
+                        "prayerTime": "05:10"
                     },
                     {
                         "prayerName": "Lever du Soleil",
@@ -10116,7 +10115,7 @@
                     },
                     {
                         "prayerName": "Fajr",
-                        "prayerTime": "05:01"
+                        "prayerTime": "05:10"
                     },
                     {
                         "prayerName": "Lever du Soleil",
@@ -10128,7 +10127,7 @@
                     },
                     {
                         "prayerName": "Dhuhr",
-                        "prayerTime": "12:02"
+                        "prayerTime": "12:20"
                     },
                     {
                         "prayerName": "Asr",
@@ -10153,7 +10152,7 @@
                     },
                     {
                         "prayerName": "Fajr",
-                        "prayerTime": "05:01"
+                        "prayerTime": "05:10"
                     },
                     {
                         "prayerName": "Lever du Soleil",
@@ -10165,7 +10164,7 @@
                     },
                     {
                         "prayerName": "Dhuhr",
-                        "prayerTime": "12:02"
+                        "prayerTime": "12:20"
                     },
                     {
                         "prayerName": "Asr",
@@ -10515,7 +10514,7 @@
                     },
                     {
                         "prayerName": "Esha",
-                        "prayerTime": "19:04"
+                        "prayerTime": "19:40"
                     }
                 ]
             },
@@ -10676,7 +10675,7 @@
                     },
                     {
                         "prayerName": "Fajr",
-                        "prayerTime": "04:01"
+                        "prayerTime": "04:10"
                     },
                     {
                         "prayerName": "Lever du Soleil",
@@ -10713,7 +10712,7 @@
                     },
                     {
                         "prayerName": "Fajr",
-                        "prayerTime": "04:01"
+                        "prayerTime": "04:10"
                     },
                     {
                         "prayerName": "Lever du Soleil",
@@ -10770,7 +10769,7 @@
                     },
                     {
                         "prayerName": "Maghrib",
-                        "prayerTime": "18:03"
+                        "prayerTime": "18:30"
                     },
                     {
                         "prayerName": "Esha",
@@ -10807,7 +10806,7 @@
                     },
                     {
                         "prayerName": "Maghrib",
-                        "prayerTime": "18:03"
+                        "prayerTime": "18:30"
                     },
                     {
                         "prayerName": "Esha",
@@ -10996,7 +10995,7 @@
                     },
                     {
                         "prayerName": "Esha",
-                        "prayerTime": "19:05"
+                        "prayerTime": "19:50"
                     }
                 ]
             },
@@ -11025,7 +11024,7 @@
                     },
                     {
                         "prayerName": "Asr",
-                        "prayerTime": "16:03"
+                        "prayerTime": "16:30"
                     },
                     {
                         "prayerName": "Maghrib",
@@ -11062,7 +11061,7 @@
                     },
                     {
                         "prayerName": "Asr",
-                        "prayerTime": "16:03"
+                        "prayerTime": "16:30"
                     },
                     {
                         "prayerName": "Maghrib",
@@ -11330,11 +11329,11 @@
                     },
                     {
                         "prayerName": "Maghrib",
-                        "prayerTime": "18:01"
+                        "prayerTime": "18:10"
                     },
                     {
                         "prayerName": "Esha",
-                        "prayerTime": "19:02"
+                        "prayerTime": "19:20"
                     }
                 ]
             },
@@ -11367,11 +11366,11 @@
                     },
                     {
                         "prayerName": "Maghrib",
-                        "prayerTime": "18:01"
+                        "prayerTime": "18:10"
                     },
                     {
                         "prayerName": "Esha",
-                        "prayerTime": "19:02"
+                        "prayerTime": "19:20"
                     }
                 ]
             },
@@ -11408,7 +11407,7 @@
                     },
                     {
                         "prayerName": "Esha",
-                        "prayerTime": "19:02"
+                        "prayerTime": "19:20"
                     }
                 ]
             },
@@ -11491,11 +11490,11 @@
                 "prayer": [
                     {
                         "prayerName": "Suhoor",
-                        "prayerTime": "04:03"
+                        "prayerTime": "04:30"
                     },
                     {
                         "prayerName": "Fajr",
-                        "prayerTime": "04:04"
+                        "prayerTime": "04:40"
                     },
                     {
                         "prayerName": "Lever du Soleil",
@@ -11898,11 +11897,11 @@
                 "prayer": [
                     {
                         "prayerName": "Suhoor",
-                        "prayerTime": "04:02"
+                        "prayerTime": "04:20"
                     },
                     {
                         "prayerName": "Fajr",
-                        "prayerTime": "04:03"
+                        "prayerTime": "04:30"
                     },
                     {
                         "prayerName": "Lever du Soleil",
@@ -12185,7 +12184,7 @@
                     },
                     {
                         "prayerName": "Esha",
-                        "prayerTime": "19:03"
+                        "prayerTime": "19:30"
                     }
                 ]
             },
@@ -12222,7 +12221,7 @@
                     },
                     {
                         "prayerName": "Esha",
-                        "prayerTime": "19:03"
+                        "prayerTime": "19:30"
                     }
                 ]
             },
@@ -12342,11 +12341,11 @@
                 "prayer": [
                     {
                         "prayerName": "Suhoor",
-                        "prayerTime": "04:01"
+                        "prayerTime": "04:10"
                     },
                     {
                         "prayerName": "Fajr",
-                        "prayerTime": "04:02"
+                        "prayerTime": "04:20"
                     },
                     {
                         "prayerName": "Lever du Soleil",
@@ -12366,7 +12365,7 @@
                     },
                     {
                         "prayerName": "Maghrib",
-                        "prayerTime": "18:02"
+                        "prayerTime": "18:20"
                     },
                     {
                         "prayerName": "Esha",
@@ -12403,7 +12402,7 @@
                     },
                     {
                         "prayerName": "Maghrib",
-                        "prayerTime": "18:02"
+                        "prayerTime": "18:20"
                     },
                     {
                         "prayerName": "Esha",
@@ -12499,7 +12498,7 @@
                     },
                     {
                         "prayerName": "Fajr",
-                        "prayerTime": "05:01"
+                        "prayerTime": "05:10"
                     },
                     {
                         "prayerName": "Lever du Soleil",
@@ -12536,7 +12535,7 @@
                     },
                     {
                         "prayerName": "Fajr",
-                        "prayerTime": "05:01"
+                        "prayerTime": "05:10"
                     },
                     {
                         "prayerName": "Lever du Soleil",
@@ -12680,7 +12679,7 @@
                 "prayer": [
                     {
                         "prayerName": "Suhoor",
-                        "prayerTime": "05:56"
+                        "prayerTime": "04:56"
                     },
                     {
                         "prayerName": "Fajr",
@@ -12939,7 +12938,7 @@
                 "prayer": [
                     {
                         "prayerName": "Suhoor",
-                        "prayerTime": "04:05"
+                        "prayerTime": "04:50"
                     },
                     {
                         "prayerName": "Fajr",
@@ -13066,7 +13065,7 @@
                     },
                     {
                         "prayerName": "Dhuhr",
-                        "prayerTime": "12:01"
+                        "prayerTime": "12:10"
                     },
                     {
                         "prayerName": "Asr",
@@ -13103,7 +13102,7 @@
                     },
                     {
                         "prayerName": "Dhuhr",
-                        "prayerTime": "12:01"
+                        "prayerTime": "12:10"
                     },
                     {
                         "prayerName": "Asr",
@@ -13140,7 +13139,7 @@
                     },
                     {
                         "prayerName": "Dhuhr",
-                        "prayerTime": "12:01"
+                        "prayerTime": "12:10"
                     },
                     {
                         "prayerName": "Asr",
@@ -13346,11 +13345,11 @@
                 "prayer": [
                     {
                         "prayerName": "Suhoor",
-                        "prayerTime": "04:04"
+                        "prayerTime": "04:40"
                     },
                     {
                         "prayerName": "Fajr",
-                        "prayerTime": "04:05"
+                        "prayerTime": "04:50"
                     },
                     {
                         "prayerName": "Lever du Soleil",
@@ -13481,7 +13480,7 @@
                     },
                     {
                         "prayerName": "Maghrib",
-                        "prayerTime": "18:01"
+                        "prayerTime": "18:10"
                     },
                     {
                         "prayerName": "Esha",
@@ -13518,7 +13517,7 @@
                     },
                     {
                         "prayerName": "Maghrib",
-                        "prayerTime": "18:01"
+                        "prayerTime": "18:10"
                     },
                     {
                         "prayerName": "Esha",
@@ -13555,11 +13554,11 @@
                     },
                     {
                         "prayerName": "Maghrib",
-                        "prayerTime": "18:01"
+                        "prayerTime": "18:10"
                     },
                     {
                         "prayerName": "Esha",
-                        "prayerTime": "19:02"
+                        "prayerTime": "19:20"
                     }
                 ]
             }
